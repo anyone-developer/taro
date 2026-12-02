@@ -31,7 +31,7 @@
     "babel-plugin-transform-taroapi": "workspace:*",
     "connect-history-api-fallback": "^2.0.0",
     "fast-glob": "^3.3.2",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.0.1",
     "json5": "^2.2.3",
     "lodash": "^4.17.21",
     "magic-string": "^0.30.10",
