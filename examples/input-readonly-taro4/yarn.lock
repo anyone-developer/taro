@@ -6556,9 +6556,9 @@ http-proxy-agent@^7.0.2:
     debug "^4.3.4"
 
 http-proxy-middleware@^2.0.3:
-  version "2.0.9"
-  resolved "http://registry.m.jd.com/http-proxy-middleware/download/http-proxy-middleware-2.0.9.tgz#e9e63d68afaa4eee3d147f39149ab84c0c2815ef"
-  integrity sha1-6eY9aK+qTu49FH85FJq4TAwoFe8=
+  version "2.0.12"
+  resolved "https://registry.yarnpkg.com/http-proxy-middleware/-/http-proxy-middleware-2.0.12.tgz#8701838e1495d854fa1f77e368697da32349402d"
+  integrity sha512-XlshaD1JTph+1Itj2B+m+zrVaMKmdYkE+452U+scHCsQgL2eXpjGliTmHLZi8Ly5/w86IC9ZGrOYTuzTyUMxAg==
   dependencies:
     "@types/http-proxy" "^1.17.8"
     http-proxy "^1.18.1"
@@ -8974,7 +8974,7 @@ postcss@^7.0.23:
     picocolors "^0.2.1"
     source-map "^0.6.1"
 
-postcss@^8.0.0, postcss@^8.2.14, postcss@^8.4.33, postcss@^8.4.38, postcss@^8.5.6:
+postcss@^8.0.0, postcss@^8.2.14, postcss@^8.4.33, postcss@^8.5.6:
   version "8.5.6"
   resolved "http://registry.m.jd.com/postcss/download/postcss-8.5.6.tgz#2825006615a619b4f62a9e7426cc120b349a8f3c"
   integrity sha1-KCUAZhWmGbT2Kp50JswSCzSajzw=
